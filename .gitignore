@@ -1,0 +1,17 @@
+node_modules/
+# Owner data never goes in the repo. It lives in the data folder (see `caretaker where`).
+clients.json
+jobs/
+shots/
+reports/
+checks.json
+run-weekly.js
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.playwright-mcp/
+# Private working notes from the original build
+docs/RESUME-CARETAKER.md
+docs/project-memory-note.md

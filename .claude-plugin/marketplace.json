@@ -1,0 +1,15 @@
+{
+  "name": "pixelatedarc-caretaker",
+  "description": "ZFR Webflow Caretaker plugin for Claude Code",
+  "owner": {
+    "name": "Hasan Zafar"
+  },
+  "plugins": [
+    {
+      "name": "caretaker",
+      "description": "Webflow client change requests by email, with two owner approvals, before/after screenshots, a local dashboard and weekly site reports.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

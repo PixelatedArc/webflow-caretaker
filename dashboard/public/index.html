@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZFR Caretaker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M9 17l4.5 4.5L23 11' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="logo"><span class="mark">ZFR</span><div><b>Caretaker</b><small id="ver"></small></div></div>
+    <nav id="nav">
+      <a data-view="overview" class="on"><i>◎</i>Overview</a>
+      <a data-view="jobs"><i>☰</i>Requests</a>
+      <a data-view="clients"><i>◇</i>Clients</a>
+      <a data-view="reports"><i>▤</i>Reports</a>
+      <a data-view="settings"><i>⚙</i>Settings</a>
+    </nav>
+    <div class="side-foot">
+      <p>Approvals, edits and emails happen in Claude Code. Type <code>/caretaker</code>.</p>
+    </div>
+  </aside>
+  <main>
+    <header class="top">
+      <h1 id="title">Overview</h1>
+      <div class="top-r"><span id="owner" class="muted"></span><button class="ghost" id="refresh" title="Refresh">↻</button></div>
+    </header>
+    <div id="banner"></div>
+    <section id="view"></section>
+  </main>
+</div>
+<div id="drawer" class="drawer" hidden><div class="drawer-bg" data-close></div><div class="drawer-panel"><button class="x" data-close>×</button><div id="drawer-body"></div></div></div>
+<div id="modal" class="modal" hidden><div class="drawer-bg" data-close></div><div class="modal-panel"><button class="x" data-close>×</button><div id="modal-body"></div></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

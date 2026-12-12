@@ -1,0 +1,9 @@
+Copyright (c) 2026 Hasan Zafar. All rights reserved.
+
+This software and its source code are private and proprietary. No permission is
+granted to copy, modify, distribute, sublicense or sell it, in whole or in part,
+without prior written permission from the copyright holder.
+
+Third-party components keep their own licenses: Playwright (Apache-2.0),
+axe-core (MPL-2.0). The site scanner in lib/engine is adapted from Breakpoint QA
+by the same author.

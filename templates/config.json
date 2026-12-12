@@ -1,0 +1,31 @@
+{
+  "ownerName": "Your name",
+  "ownerGmail": "",
+  "brand": {
+    "name": "",
+    "tagline": "Website care",
+    "accent": "#4f46e5"
+  },
+  "lookbackDays": 14,
+  "siteChecks": {
+    "pages": 5,
+    "links": true,
+    "a11y": true
+  },
+  "browserChannel": "auto",
+  "dashboard": {
+    "port": 4807
+  },
+  "gmailLabels": {
+    "newRequest": "Caretaker/1 New request",
+    "waitingClient": "Caretaker/2 Waiting for client",
+    "clientReplied": "Caretaker/3 Client replied",
+    "done": "Caretaker/4 Done"
+  },
+  "emails": {
+    "preview": "Hi {{clientFirstName}},\n\nYour change is ready to review. Nothing is live yet.\n\nWhat changed:\n{{changes}}\n\nPreview:\n{{previewLinks}}\n\nReply YES and I will publish it, or tell me what to adjust.\n\n{{ownerName}}",
+    "live": "Hi {{clientFirstName}},\n\nYour change is now live:\n{{changes}}\n\nYou can see it here:\n{{liveLinks}}\n\nIf it still shows the old version, refresh the page once.\n\n{{ownerName}}",
+    "clarify": "Hi {{clientFirstName}},\n\nThanks for the request. Before I make the change I need to check one thing:\n\n{{question}}\n\n{{ownerName}}",
+    "out-of-scope": "Hi {{clientFirstName}},\n\nThanks for the request. {{reason}}\n\nI will look at this myself and come back to you with the next step.\n\n{{ownerName}}"
+  }
+}

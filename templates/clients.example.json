@@ -1,0 +1,25 @@
+{
+  "clients": [
+    {
+      "id": "acme-dental",
+      "name": "Acme Dental",
+      "contactFirstName": "Dana",
+      "emails": [
+        "dana@acme-dental.example"
+      ],
+      "siteId": "0123456789abcdef01234567",
+      "stagingUrl": "https://acme-dental.webflow.io",
+      "liveDomains": [
+        "www.acme-dental.example"
+      ],
+      "plan": {
+        "name": "Care",
+        "requestsPerMonth": 8
+      },
+      "cmsStagingIsolated": null,
+      "weeklyReport": true,
+      "active": true,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "webflow-caretaker",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Client change requests for Webflow sites, handled by Claude with two owner approvals. Local dashboard, before/after screenshots, site checks and weekly PDF reports.",
+  "author": "Hasan Zafar",
+  "license": "UNLICENSED",
+  "main": "bin/caretaker.js",
+  "bin": {
+    "caretaker": "bin/caretaker.js"
+  },
+  "scripts": {
+    "test": "node test/run-tests.js && node test/app-tests.js",
+    "setup": "node bin/caretaker.js setup",
+    "dashboard": "node bin/caretaker.js dashboard"
+  },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.65.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
